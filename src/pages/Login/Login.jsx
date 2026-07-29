@@ -7,9 +7,9 @@ function Login() {
       {/* Left Side */}
       <div className="left-section">
 
-        <h1>College</h1>
+        
 
-        <h2>Peer Marking System</h2>
+        <h1>Peer Marking System</h1>
 
         <p>"Fair Review, Better Learning."</p>
 
