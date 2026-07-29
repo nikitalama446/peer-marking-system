@@ -3,94 +3,174 @@ import "./Dashboard.css";
 export default function Dashboard() {
 
   return (
+    <div className="dashboard">
 
-    <div className="Dashboard">
-
+      {/* Sidebar */}
       <aside className="sidebar">
 
-        <h2>CPMS</h2>
+        <div className="brand">
+  <div className="logo">PMS</div>
+  <h2>PMS</h2>
+</div>
 
-        <ul>
-          <li>Dashboard</li>
-          <li>Students</li>
-          <li>Lecturers</li>
-          <li>Courses</li>
-          <li>Assignments</li>
-          <li>Peer Reviews</li>
-          <li>Reports</li>
-          <li>Settings</li>
+
+        <ul className="menu">
+
+          <li className="active">
+            <span>🏠</span> Dashboard
+          </li>
+
+          <li>
+            <span>👨‍🎓</span> Students
+          </li>
+
+          <li>
+            <span>👨‍🏫</span> Lecturers
+          </li>
+
+          <li>
+            <span>📚</span> Courses
+          </li>
+
+          <li>
+            <span>📝</span> Assignments
+          </li>
+
+          <li>
+            <span>⭐</span> Peer Reviews
+          </li>
+
+          <li>
+            <span>📊</span> Reports
+          </li>
+
+          <li>
+            <span>⚙</span> Settings
+          </li>
+
         </ul>
+
 
       </aside>
 
-      <main className="content">
 
-        <h1>Dashboard</h1>
 
-        <div className="cards">
+      {/* Main Content */}
 
-          <div className="card">
+      <main className="main">
+
+
+        <header className="topbar">
+
+          <h1>Dashboard</h1>
+
+          <div className="profile">
+            Admin
+          </div>
+
+        </header>
+
+
+
+        {/* Cards */}
+
+        <section className="cards">
+
+
+          <div className="card blue">
             <h2>120</h2>
             <p>Total Students</p>
           </div>
 
-          <div className="card">
+
+          <div className="card green">
             <h2>15</h2>
             <p>Total Lecturers</p>
           </div>
 
-          <div className="card">
+
+          <div className="card orange">
             <h2>8</h2>
-            <p>Courses</p>
+            <p>Total Courses</p>
           </div>
 
-          <div className="card">
+
+          <div className="card purple">
             <h2>12</h2>
             <p>Assignments</p>
           </div>
 
-        </div>
 
-        <div className="table">
+        </section>
 
-          <h2>Recent Activities</h2>
+
+
+
+        {/* Table */}
+
+        <div className="activity">
+
+
+          <h2>
+            Recent Activities
+          </h2>
+
 
           <table>
 
             <thead>
               <tr>
                 <th>Activity</th>
-                <th>Time</th>
+                <th>User</th>
+                <th>Status</th>
+                <th>Date</th>
               </tr>
             </thead>
+
 
             <tbody>
 
               <tr>
-                <td>React Project Created</td>
-                <td>2 Hours Ago</td>
-              </tr>
-
-              <tr>
-                <td>Database Assignment</td>
+                <td>Assignment Submitted</td>
+                <td>Student</td>
+                <td className="success">
+                  Completed
+                </td>
                 <td>Today</td>
               </tr>
 
+
               <tr>
-                <td>Peer Review Submitted</td>
+                <td>Peer Review Done</td>
+                <td>Lecturer</td>
+                <td className="success">
+                  Completed
+                </td>
                 <td>Yesterday</td>
               </tr>
+
+
+              <tr>
+                <td>New Course Added</td>
+                <td>Admin</td>
+                <td className="pending">
+                  Pending
+                </td>
+                <td>10 July</td>
+              </tr>
+
 
             </tbody>
 
           </table>
 
+
         </div>
+
 
       </main>
 
+
     </div>
-
   );
-
 }
