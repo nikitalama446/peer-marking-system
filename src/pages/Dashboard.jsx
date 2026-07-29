@@ -1,10 +1,10 @@
-import "./dashboard.css";
+import "./Dashboard.css";
 
 export default function Dashboard() {
 
   return (
 
-    <div className="dashboard">
+    <div className="Dashboard">
 
       <aside className="sidebar">
 
